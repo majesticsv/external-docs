@@ -27,12 +27,9 @@ os servidores de jogos e a linha de comando.
 
 ## Para quem automatiza
 
-- **[CLI mjsv](/cli)**: a linha de comando da Majestic. Com ela você gerencia VPS, servidores de
-  jogos, firewall, pedidos e tickets pelo terminal, em scripts, no CI ou junto com agentes de IA.
-  Comece pela [instalação](./cli/instalacao.md).
-- **[Tutoriais](/tutoriais)**: guias passo a passo para
-  [conectar ao seu servidor por SSH](./how-to/SSH/ssh-client.md) e
-  [transferir arquivos por SFTP](./how-to/sftp-client.md).
+**[CLI mjsv](/cli)**: a linha de comando da Majestic. Com ela você gerencia VPS, servidores de jogos,
+firewall, pedidos e tickets pelo terminal, em scripts, no CI ou junto com agentes de IA. Comece pela
+[instalação](./cli/instalacao.md).
 
 ## Links úteis
 

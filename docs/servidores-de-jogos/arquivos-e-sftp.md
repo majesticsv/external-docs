@@ -44,11 +44,18 @@ Para enviar muitos arquivos, ou arquivos grandes, o SFTP é mais prático do que
 2. Num programa de SFTP, como o [FileZilla](https://filezilla-project.org/) ou o
    [WinSCP](https://winscp.net/), crie uma conexão com:
    - **Protocolo:** SFTP;
-   - **Host** e **porta:** os que aparecem em **Host**;
+   - **Host** e **porta:** o **Host** vem no formato `sftp://endereço:porta`. Use o endereço no campo de host
+     e o número depois dos dois-pontos no campo de porta;
    - **Usuário:** o que aparece em **Usuário**, copiado exatamente como está, com o ponto e o código no final;
    - **Senha:** a mesma senha que você usa para entrar no painel.
 
-O tutorial [Como usar um cliente SFTP](../how-to/sftp-client.md) mostra o passo a passo, inclusive pelo terminal.
+Pelo terminal (Linux, macOS ou PowerShell no Windows), o comando é:
+
+```bash
+sftp -P PORTA USUARIO@ENDERECO
+```
+
+Dentro do `sftp`, `put arquivo` envia, `get arquivo` baixa, `ls` lista e `exit` sai.
 
 :::info
 

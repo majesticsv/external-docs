@@ -73,8 +73,11 @@ const config: Config = {
       {
         // URLs antigas, de quando as docs moravam em /docs.
         redirects: [
-          { from: "/docs/category/tutoriais", to: "/tutoriais" },
-          { from: "/docs/category/conexões-ssh", to: "/tutoriais/ssh" },
+          // Tutoriais antigos de SSH e SFTP, substituídos pelos guias de VPS e de servidores de jogos.
+          { from: "/docs/category/tutoriais", to: "/" },
+          { from: "/docs/category/conexões-ssh", to: "/vps/acesso" },
+          { from: "/docs/how-to/SSH/ssh-client", to: "/vps/acesso" },
+          { from: "/docs/how-to/sftp-client", to: "/servidores-de-jogos/arquivos-e-sftp" },
           // Rascunhos que chegaram a ser publicados (hoje em docs/_rascunhos).
           ...[
             "/docs/category/api",
@@ -124,11 +127,6 @@ const config: Config = {
           position: "left",
         },
         {
-          to: "/tutoriais",
-          label: "Tutoriais",
-          position: "left",
-        },
-        {
           href: "https://mjsv.io",
           label: "Site",
           position: "right",
@@ -155,7 +153,6 @@ const config: Config = {
             { label: "VPS", to: "/vps" },
             { label: "Servidores de jogos", to: "/servidores-de-jogos" },
             { label: "CLI", to: "/cli" },
-            { label: "Tutoriais", to: "/tutoriais" },
           ],
         },
         {

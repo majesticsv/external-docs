@@ -24,7 +24,7 @@ Como nas VPS, os comandos recebem o **id do serviço**: a coluna `SERVICE` de `m
 | `mjsv gs kill SERVICO` | Mata o processo sem salvar. Pede confirmação. |
 | `mjsv gs reinstall SERVICO` | Roda de novo o script de instalação. Pede confirmação. |
 | `mjsv gs metadata SERVICO` | Metadados do servidor. |
-| `mjsv gs sftp SERVICO` | Credenciais de SFTP. Veja [como usar um cliente SFTP](../../how-to/sftp-client.md). |
+| `mjsv gs sftp SERVICO` | Credenciais de SFTP. Veja [Arquivos e SFTP](../../servidores-de-jogos/arquivos-e-sftp.md#sftp). |
 | `mjsv gs startup SERVICO --env CHAVE=VALOR` | Altera variáveis de inicialização do servidor. Repita `--env` para várias. |
 | `mjsv gs by-service SERVICO` | Mostra o servidor a partir do id de serviço de um pedido, sem precisar saber o tipo do recurso. |
 

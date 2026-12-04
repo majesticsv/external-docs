@@ -31,8 +31,3 @@ antes de abrir o PR.
 
 Todo push na `master` publica o site no GitHub Pages (`.github/workflows/deploy.yml`). Pull requests
 para a `master` só rodam o build (`.github/workflows/test-deploy.yml`). Trabalhe em branch e abra PR.
-
-## Pendências
-
-- [ ] Separar os sistemas operacionais nas conexões SSH.
-- [ ] Indexar as opções de clientes no início do guia.

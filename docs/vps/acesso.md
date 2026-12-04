@@ -14,8 +14,12 @@ Com o **IP público** e a **Senha do sistema** que aparecem no topo do painel da
 ssh root@IP_PUBLICO
 ```
 
-Se nunca usou SSH, o tutorial [Como usar um cliente SSH](../how-to/SSH/ssh-client.md) mostra o passo a passo
-no Linux, no macOS e no Windows.
+O comando funciona no terminal do Linux e do macOS e no PowerShell ou no Terminal do Windows 10 e 11. Se
+preferir um programa com janela, use o [PuTTY](https://www.putty.org/): em **Host Name**, coloque o IP
+público, deixe a porta 22 e entre com o usuário `root`.
+
+Na primeira conexão, o SSH pergunta se você confia na identidade do servidor. Confira se o IP é o da sua VPS,
+digite `yes` e, em seguida, a senha. A senha não aparece enquanto você digita, é normal.
 
 :::info
 
