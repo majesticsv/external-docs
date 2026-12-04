@@ -114,6 +114,11 @@ const config: Config = {
       },
       items: [
         {
+          to: "/primeiros-passos",
+          label: "Guias",
+          position: "left",
+        },
+        {
           to: "/cli",
           label: "CLI",
           position: "left",
@@ -146,6 +151,9 @@ const config: Config = {
         {
           title: "Documentação",
           items: [
+            { label: "Primeiros passos", to: "/primeiros-passos" },
+            { label: "VPS", to: "/vps" },
+            { label: "Servidores de jogos", to: "/servidores-de-jogos" },
             { label: "CLI", to: "/cli" },
             { label: "Tutoriais", to: "/tutoriais" },
           ],
