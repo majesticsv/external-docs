@@ -20,6 +20,8 @@ No topo ficam as informações de que você precisa para acessar a máquina:
 Os botões **Ligar**, **Desligar** e **Reiniciar** controlam a energia da VPS. Para usá-los, você precisa da
 permissão **Controlar energia das VPS**.
 
+![Painel da VPS, com o sistema operacional, o usuário root, a senha do sistema, o IP público e as abas](./img/painel-vps.png)
+
 ## As abas
 
 | Aba | Para que serve |

@@ -30,6 +30,8 @@ Filtre a lista por **status** e por **tipo**:
 A fatura avisa quanto falta para o vencimento (**Vence em X dia(s)**) ou mostra **Vencido** quando o prazo já
 passou. A **Visão geral** do projeto também mostra o quadro **Faturas a pagar**.
 
+![Página Faturas, com os filtros de status e de tipo e a lista de faturas pagas](./img/faturas.png)
+
 ## Pagar
 
 Abra a fatura e clique em **Pagar**. As formas de pagamento são as mesmas da contratação: veja

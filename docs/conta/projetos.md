@@ -37,6 +37,8 @@ Dentro de um projeto, o menu lateral tem:
 | **Equipe** | Membros, convites, cargos e permissões. Veja [Equipe e permissões](./equipe-e-permissoes.md). |
 | **Configurações** | Nome do projeto e exclusão. |
 
+![Visão geral de um projeto, com a lista de serviços, faturas a pagar e tickets em aberto](./img/visao-geral-projeto.png)
+
 Os cartões em **Serviços** também mostram avisos de cobrança: **Pagamento pendente**, **Em atraso** e
 **Aguardando entrega**.
 

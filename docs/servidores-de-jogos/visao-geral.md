@@ -14,8 +14,10 @@ leva de alguns segundos a alguns minutos, dependendo do jogo.
 ## O topo do painel
 
 - **Iniciar**, **Reiniciar** e **Parar** controlam a energia do servidor.
-- O endereço **IP:porta** é o que os jogadores usam para entrar. Clique nele para copiar.
+- O endereço **IP:porta** é o que os jogadores usam para entrar. Use **Copiar**, ao lado dele, para copiar.
 - **Renomear serviço** muda o nome com que o servidor aparece no painel.
+
+![Painel do servidor de jogo, com o endereço IP:porta, os botões de energia, as abas e o console](./img/painel-servidor.png)
 
 ## As abas
 

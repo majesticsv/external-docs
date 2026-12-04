@@ -22,6 +22,8 @@ que mais o jogo oferecer. Cada jogo tem as próprias variáveis.
   podem ser alteradas pelo painel.
 - No Project Zomboid, as variáveis ficam agrupadas por assunto, como Acesso, Mundo, PvP e Jogadores.
 
+![Seção Servidor da aba Configurações, com a busca e as variáveis de inicialização](./img/variaveis.png)
+
 A maioria das mudanças só vale depois de **reiniciar** o servidor.
 
 No fim da seção fica o **Comando de inicialização**, a linha de comando usada para iniciar o servidor com essas

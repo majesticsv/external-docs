@@ -23,6 +23,8 @@ A aba **Arquivos** mostra as pastas do servidor e abre os arquivos de texto num 
 | Baixar | **Baixar**. |
 | Compactar | **Arquivar** gera um arquivo compactado com os itens selecionados. |
 
+![Aba Arquivos, com o explorador de pastas à esquerda e o editor à direita](./img/arquivos.png)
+
 :::tip Faça suas cópias
 
 Os planos não incluem backup. De tempos em tempos, use **Arquivar** no mundo ou nas configurações e **Baixar**
@@ -34,7 +36,11 @@ o arquivo compactado, ou copie tudo por SFTP.
 
 Para enviar muitos arquivos, ou arquivos grandes, o SFTP é mais prático do que o navegador.
 
-1. No painel do servidor, abra a aba **SFTP**. Em **Detalhes de conexão** estão o **Usuário** e o **Host**.
+1. No painel do servidor, abra a aba **SFTP**. Em **Detalhes de conexão** estão o **Usuário** e o **Host**. Clique
+   em **Mostrar** para ver cada um, ou no botão ao lado para copiar.
+
+   ![Aba SFTP com os campos Usuário e Host em Detalhes de conexão](./img/sftp.png)
+
 2. Num programa de SFTP, como o [FileZilla](https://filezilla-project.org/) ou o
    [WinSCP](https://winscp.net/), crie uma conexão com:
    - **Protocolo:** SFTP;

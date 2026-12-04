@@ -23,6 +23,8 @@ disponibilidade dos serviços, as manutenções e os incidentes em andamento.
    - **Descrição**: o que aconteceu, quando, e o que você já tentou.
 3. Envie.
 
+![Formulário Criar novo ticket, com título, categoria, serviço e descrição](./img/novo-ticket.png)
+
 Na descrição, você pode inserir imagens (PNG, JPG, GIF ou WebP, de até 5 MB cada). Outros tipos de
 anexo não são aceitos. Para logs longos, cole o trecho relevante no texto.
 

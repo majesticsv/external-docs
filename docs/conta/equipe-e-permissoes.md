@@ -44,6 +44,8 @@ Um cargo é um conjunto de permissões. Na aba **Cargos e permissões**:
 
 Só o proprietário pode dar a permissão **Acesso total**.
 
+![Aba Cargos e permissões, com o formulário Criar cargo e os modelos Administrador, Financeiro, Suporte e Somente leitura](./img/cargos.png)
+
 ## Permissões
 
 | Grupo | Permissão |

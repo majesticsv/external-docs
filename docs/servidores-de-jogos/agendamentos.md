@@ -22,6 +22,8 @@ reiniciar o servidor toda madrugada, ou avisar os jogadores no chat antes de um 
 4. Se quiser, marque **Executar apenas quando o servidor estiver online**.
 5. Salve.
 
+![Janela Novo Agendamento, com o nome, o tipo de agendamento e as opções de execução](./img/novo-agendamento.png)
+
 Prefere escrever a expressão cron? Use o **Modo Expert - Cron Manual**, com os cinco campos de sempre
 (minuto, hora, dia do mês, mês e dia da semana). A **Pré-visualização** mostra quando o agendamento vai rodar.
 

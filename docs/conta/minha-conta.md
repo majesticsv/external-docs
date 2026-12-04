@@ -24,6 +24,8 @@ A aba **Dados Fiscais** guarda os dados usados na nota fiscal:
 
 Sem CPF ou CNPJ cadastrado, não é possível pagar pedidos. Veja [Faturas e nota fiscal](../pagamentos/faturas.md).
 
+![Aba Dados Fiscais em Minha conta, com o tipo de documento, o CPF e o nome completo](./img/dados-fiscais.png)
+
 ## Projetos
 
 A aba **Projetos** lista os projetos dos quais você participa e o seu cargo em cada um ("Sem cargo" quando você

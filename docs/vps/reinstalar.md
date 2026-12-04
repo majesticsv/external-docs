@@ -19,10 +19,13 @@ Faça uma cópia de tudo o que importa antes de reinstalar. Os planos não inclu
 
 1. No painel da VPS, abra a aba **Sistema**.
 2. Em **Reinstalar Sistema Operacional**, escolha o sistema. Aparecem só as imagens disponíveis na região da VPS.
-3. Defina a **Nova senha do sistema**, com 8 a 128 caracteres e pelo menos uma letra e um número. Se preferir, use
-   **Gerar nova senha aleatória** e copie a senha gerada.
+3. Em **Nova senha do sistema**, o painel já sugere uma senha aleatória: copie e guarde antes de continuar. Se
+   preferir, digite a sua, com 8 a 128 caracteres e pelo menos uma letra e um número, ou gere outra com
+   **Gerar nova senha aleatória**.
 4. Marque **Confirmo que entendo que todos os dados serão perdidos**.
 5. Confirme a reinstalação.
+
+![Aba Sistema da VPS, com o sistema atual e a escolha do novo sistema e da nova senha](./img/reinstalar.png)
 
 ## O que acontece
 

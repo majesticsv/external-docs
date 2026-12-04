@@ -22,6 +22,8 @@ Em [mjsv.io/services](https://mjsv.io/services), siga as etapas do checkout:
 
 Tem um cupom? Use o campo **Tem um cupom?** no **Resumo do Pedido** antes de clicar em **Finalizar Compra**.
 
+![Primeira etapa do checkout, com a escolha do tipo de serviço e o Resumo do Pedido ao lado](./img/checkout.png)
+
 ## 2. Pague
 
 Na tela de pagamento, escolha a forma de pagamento: PIX, boleto ou cartão de crédito ou débito. Se tiver saldo
