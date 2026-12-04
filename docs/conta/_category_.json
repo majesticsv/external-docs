@@ -1,0 +1,9 @@
+{
+  "label": "Conta e projetos",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "slug": "/conta",
+    "description": "Sua conta, os projetos que agrupam seus serviços e quem mais tem acesso a eles."
+  }
+}

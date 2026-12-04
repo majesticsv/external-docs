@@ -1,41 +1,33 @@
-# Website
+# Majestic Docs
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Código-fonte de [docs.mjsv.io](https://docs.mjsv.io), a documentação pública da Majestic Servers,
+feita com [Docusaurus](https://docusaurus.io/).
 
-### Installation
+## Rodando localmente
 
-```
-$ yarn
-```
+Precisa de Node.js 20 ou mais novo (o CI usa o 22).
 
-### Local Development
-
-```
-$ yarn start
-```
-
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-### Build
-
-```
-$ yarn build
+```bash
+npm ci          # instala as dependências exatas do package-lock.json
+npm start       # servidor de desenvolvimento em http://localhost:3000, com recarga automática
+npm run build   # gera o site estático em build/
+npm run serve   # serve o build/ localmente para conferir o resultado
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+O build falha se houver link interno quebrado (`onBrokenLinks: "throw"`), então rode `npm run build`
+antes de abrir o PR.
 
-### Deployment
+## Onde fica cada coisa
 
-Using SSH:
+- `docs/` — as páginas, em Markdown. A barra lateral é gerada a partir das pastas; a ordem e o nome
+  de cada categoria ficam no `_category_.json` dela.
+- `docs/_rascunhos/` — notas que ainda não viraram página. Pastas que começam com `_` não são
+  publicadas.
+- `docusaurus.config.ts` — navbar, rodapé, redirecionamentos (das URLs antigas em `/docs/...`) e metadados.
+- `src/css/custom.css` — cores e fontes da marca.
+- `static/` — arquivos servidos como estão (logo, favicon, fontes, `CNAME`).
 
-```
-$ USE_SSH=true yarn deploy
-```
+## Deploy
 
-Not using SSH:
-
-```
-$ GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+Todo push na `master` publica o site no GitHub Pages (`.github/workflows/deploy.yml`). Pull requests
+para a `master` só rodam o build (`.github/workflows/test-deploy.yml`). Trabalhe em branch e abra PR.

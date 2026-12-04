@@ -1,0 +1,9 @@
+{
+  "label": "VPS",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "slug": "/vps",
+    "description": "Acesso, firewall, rede, armazenamento e reinstalação da sua VPS."
+  }
+}

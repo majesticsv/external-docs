@@ -1,0 +1,10 @@
+{
+  "label": "Comandos",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "slug": "/cli/comandos",
+    "title": "Comandos do mjsv",
+    "description": "Os comandos do mjsv, agrupados por assunto. A referência completa de cada um está em mjsv <comando> --help."
+  }
+}

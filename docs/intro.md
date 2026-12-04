@@ -1,70 +1,41 @@
 ---
 sidebar_position: 1
+slug: /
+title: Bem-vindo
 ---
 
-# HUGE TO-DO
--  [ ] Separar os sistemas operacionais em conexoes SSH
--  [ ] indexar as opcoes de clientes no inicio do guia.
--  [ ] .
--  [ ] .
--  [ ] .
--  [ ] .
--  [ ] .
--  [ ] .
--  [ ] .
--  [ ] .
--  [ ] .
--  [ ] .
--  [ ] .
--  [ ] .
--  [ ] .
--  [ ] .
--  [ ] .
--  [ ] .
--  [ ] .
--  [ ] .
--  [ ] .
+# Bem-vindo à documentação da Majestic
 
-> # Introdução
-> 
-> Let's discover **Docusaurus in less than 5 minutes**.
-> 
-> ## Getting Started
-> 
-> Get started by **creating a new site**.
-> 
-> Or **try Docusaurus immediately** with **[docusaurus.new](https://docusaurus.new)**.
-> 
-> ### What you'll need
-> 
-> - [Node.js](https://nodejs.org/en/download/) version 18.0 or above:
->   - When installing Node.js, you are recommended to check all checkboxes related to dependencies.
-> 
-> ## Generate a new site
-> 
-> Generate a new Docusaurus site using the **classic template**.
-> 
-> The classic template will automatically be added to your project after you run the command:
-> 
-> ```bash
-> npm init docusaurus@latest my-website classic
-> ```
-> 
-> You can type this command into Command Prompt, Powershell, Terminal, or any other integrated terminal of your code editor.
-> 
-> The command also installs all necessary dependencies you need to run Docusaurus.
-> 
-> ## Start your site
-> 
-> Run the development server:
-> 
-> ```bash
-> cd my-website
-> npm run start
-> ```
-> 
-> The `cd` command changes the directory you're working with. In order to work with your newly created Docusaurus site, you'll need to navigate the terminal there.
-> 
-> The `npm run start` command builds your website locally and serves it through a development server, ready for you to view at http://localhost:3000/.
-> 
-> Open `docs/intro.md` (this page) and edit some lines: the site **reloads automatically** and displays your changes.
+Aqui você encontra o que precisa para usar os serviços da [Majestic Servers](https://mjsv.io): o painel, as VPS,
+os servidores de jogos e a linha de comando.
+
+## Por onde começar
+
+- **[Primeiros passos](/primeiros-passos)**: crie a conta, cadastre os dados fiscais e
+  [contrate o primeiro serviço](./primeiros-passos/primeiro-servico.md).
+- **[Conta e projetos](/conta)**: projetos, equipe, convites, cargos e permissões.
+- **[Pagamentos](/pagamentos)**: faturas, [renovação e atraso](./pagamentos/renovacao-e-atraso.md), mudança de
+  plano e cancelamento.
+
+## Seus serviços
+
+- **[VPS](/vps)**: acesso por SSH e console, [firewall](./vps/firewall.md), rede privada, volumes e reinstalação.
+- **[Servidores de jogos](/servidores-de-jogos)**: console, arquivos e SFTP, mods e plugins, agendamentos e
+  variáveis de inicialização.
+- **[Proteção e suporte](/protecao-e-suporte)**: a [proteção anti-DDoS](./protecao-e-suporte/protecao-ddos.md) e
+  como [abrir um ticket](./protecao-e-suporte/suporte.md).
+
+## Para quem automatiza
+
+**[CLI mjsv](/cli)**: a linha de comando da Majestic. Com ela você gerencia VPS, servidores de jogos,
+firewall, pedidos e tickets pelo terminal, em scripts, no CI ou junto com agentes de IA. Comece pela
+[instalação](./cli/instalacao.md).
+
+## Links úteis
+
+- [Painel](https://mjsv.io/dashboard): onde você contrata e gerencia seus serviços.
+- [Status](https://status.mjsv.io): situação atual dos serviços.
+- [Discord](https://discord.gg/DTtEnAfBac): comunidade e suporte.
+
+Não achou o que procurava? Abra um ticket pelo painel (ou com
+[`mjsv ticket open`](./cli/comandos/tickets.md)) ou fale com a gente no Discord.

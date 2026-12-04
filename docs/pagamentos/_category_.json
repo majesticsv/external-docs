@@ -1,0 +1,9 @@
+{
+  "label": "Pagamentos",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "slug": "/pagamentos",
+    "description": "Como contratar, pagar, renovar, mudar de plano e cancelar."
+  }
+}
