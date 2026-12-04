@@ -2,34 +2,53 @@ import { themes as prismThemes } from "prism-react-renderer";
 import type { Config } from "@docusaurus/types";
 import type * as Preset from "@docusaurus/preset-classic";
 
-// This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
+// Roda no Node.js: nada de código de navegador (APIs do browser, JSX...) aqui.
+
+// Fundo dos blocos de código no modo escuro: um cinza neutro, mais perto do fundo da página do que
+// o azulado padrão do One Dark.
+const darkCodeTheme = {
+  ...prismThemes.oneDark,
+  plain: { ...prismThemes.oneDark.plain, backgroundColor: "#1a1a1d" },
+};
 
 const config: Config = {
-  title: "Majestic Servers Docs",
-  tagline: "Dinosaurs are cool",
-  favicon: "img/favicon.ico",
+  title: "Majestic Docs",
+  tagline: "Documentação da Majestic Servers",
+  favicon: "img/favicon.svg",
 
-  // Set the production url of your site here
   url: "https://docs.mjsv.io",
-  // Set the /<baseUrl>/ pathname undeurr which your site is served
-  // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: "/",
 
-  // GitHub pages deployment config.
-  // If you aren't using GitHub pages, you don't need these.
-  organizationName: "Majestic Servers", // Usually your GitHub org/user name.
-  projectName: "external-docs", // Usually your repo name.
+  // Deploy pelo GitHub Pages (workflow .github/workflows/deploy.yml).
+  organizationName: "majesticsv",
+  projectName: "external-docs",
 
   onBrokenLinks: "throw",
   onBrokenMarkdownLinks: "warn",
 
-  // Even if you don't use internationalization, you can use this field to set
-  // useful metadata like html lang. For example, if your site is Chinese, you
-  // may want to replace "en" with "zh-Hans".
   i18n: {
-    defaultLocale: "en",
-    locales: ["en"],
+    defaultLocale: "pt-BR",
+    locales: ["pt-BR"],
   },
+
+  headTags: [
+    {
+      tagName: "link",
+      attributes: { rel: "preconnect", href: "https://fonts.googleapis.com" },
+    },
+    {
+      tagName: "link",
+      attributes: {
+        rel: "preconnect",
+        href: "https://fonts.gstatic.com",
+        crossorigin: "anonymous",
+      },
+    },
+  ],
+
+  stylesheets: [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap",
+  ],
 
   presets: [
     [
@@ -38,26 +57,45 @@ const config: Config = {
         docs: {
           sidebarPath: "./sidebars.ts",
         },
+        blog: false,
         theme: {
           customCss: "./src/css/custom.css",
         },
-        blog: false,
       } satisfies Preset.Options,
     ],
   ],
 
   themeConfig: {
-    // Replace with your project's social card
-    image: "img/docusaurus-social-card.jpg",
+    image: "img/social-card.png",
+    colorMode: {
+      defaultMode: "dark",
+      respectPrefersColorScheme: false,
+    },
     navbar: {
-      title: "Majestic Servers",
+      title: "Docs",
       logo: {
-        alt: "My Site Logo",
+        alt: "Majestic Servers",
         src: "img/logo.svg",
+        href: "/docs/intro",
       },
       items: [
         {
-          href: "https://github.com/majesticsv/",
+          to: "/docs/category/tutoriais",
+          label: "Tutoriais",
+          position: "left",
+        },
+        {
+          href: "https://mjsv.io",
+          label: "Site",
+          position: "right",
+        },
+        {
+          href: "https://mjsv.io/dashboard",
+          label: "Painel",
+          position: "right",
+        },
+        {
+          href: "https://github.com/majesticsv/mjsv-cli",
           label: "GitHub",
           position: "right",
         },
@@ -67,38 +105,37 @@ const config: Config = {
       style: "dark",
       links: [
         {
-          title: "Docs",
+          title: "Documentação",
           items: [
             {
-              label: "Documentação",
-              to: "/docs/intro",
+              label: "Tutoriais",
+              to: "/docs/category/tutoriais",
             },
           ],
         },
         {
-          title: "Community",
+          title: "Majestic",
           items: [
-            {
-              label: "Discord",
-              href: "https://discord.gg/DTtEnAfBac",
-            },
+            { label: "Site", href: "https://mjsv.io" },
+            { label: "Desenvolvedores", href: "https://mjsv.io/desenvolvedores" },
+            { label: "Status", href: "https://status.mjsv.io" },
+            { label: "Discord", href: "https://discord.gg/DTtEnAfBac" },
           ],
         },
         {
-          title: "More",
+          title: "Legal",
           items: [
-            {
-              label: "GitHub",
-              href: "https://github.com/majesticsv/",
-            },
+            { label: "Termos de uso", href: "https://mjsv.io/usage-terms" },
+            { label: "EULA", href: "https://mjsv.io/eula" },
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Majestic Servers.`,
+      copyright: `© ${new Date().getFullYear()} Majestic Hospedagem de Servidores LTDA`,
     },
     prism: {
-      theme: prismThemes.github,
-      darkTheme: prismThemes.dracula,
+      theme: prismThemes.oneLight,
+      darkTheme: darkCodeTheme,
+      additionalLanguages: ["bash", "toml", "powershell"],
     },
   } satisfies Preset.ThemeConfig,
 };
