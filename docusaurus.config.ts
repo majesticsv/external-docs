@@ -75,6 +75,16 @@ const config: Config = {
         redirects: [
           { from: "/docs/category/tutoriais", to: "/tutoriais" },
           { from: "/docs/category/conexões-ssh", to: "/tutoriais/ssh" },
+          // Rascunhos que chegaram a ser publicados (hoje em docs/_rascunhos).
+          ...[
+            "/docs/category/api",
+            "/docs/api/access",
+            "/docs/api/endpoints",
+            "/docs/category/plataforma",
+            "/docs/platform/access",
+            "/docs/platform/orgs",
+            "/docs/platform/users",
+          ].map((from) => ({ from, to: "/" })),
         ],
         // Toda página nova em /<caminho> também responde em /docs/<caminho>.
         createRedirects(existingPath: string) {
