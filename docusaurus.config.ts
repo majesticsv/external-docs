@@ -55,6 +55,8 @@ const config: Config = {
       "classic",
       {
         docs: {
+          // As docs são o site inteiro: servidas na raiz, sem o prefixo /docs.
+          routeBasePath: "/",
           sidebarPath: "./sidebars.ts",
         },
         blog: false,
@@ -62,6 +64,29 @@ const config: Config = {
           customCss: "./src/css/custom.css",
         },
       } satisfies Preset.Options,
+    ],
+  ],
+
+  plugins: [
+    [
+      "@docusaurus/plugin-client-redirects",
+      {
+        // URLs antigas, de quando as docs moravam em /docs.
+        redirects: [
+          { from: "/docs/category/tutoriais", to: "/tutoriais" },
+          { from: "/docs/category/conexões-ssh", to: "/tutoriais/ssh" },
+        ],
+        // Toda página nova em /<caminho> também responde em /docs/<caminho>.
+        createRedirects(existingPath: string) {
+          if (existingPath.endsWith(".html")) {
+            return undefined;
+          }
+          if (existingPath === "/") {
+            return ["/docs", "/docs/intro"];
+          }
+          return [`/docs${existingPath}`];
+        },
+      },
     ],
   ],
 
@@ -76,11 +101,10 @@ const config: Config = {
       logo: {
         alt: "Majestic Servers",
         src: "img/logo.svg",
-        href: "/docs/intro",
       },
       items: [
         {
-          to: "/docs/category/tutoriais",
+          to: "/tutoriais",
           label: "Tutoriais",
           position: "left",
         },
@@ -109,7 +133,7 @@ const config: Config = {
           items: [
             {
               label: "Tutoriais",
-              to: "/docs/category/tutoriais",
+              to: "/tutoriais",
             },
           ],
         },

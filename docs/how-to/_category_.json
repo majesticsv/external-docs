@@ -1,7 +1,9 @@
 {
   "label": "Tutoriais",
-  "position": 2,
+  "position": 3,
   "link": {
-    "type": "generated-index"
+    "type": "generated-index",
+    "slug": "/tutoriais",
+    "description": "Guias passo a passo para acessar e gerenciar o seu servidor."
   }
 }

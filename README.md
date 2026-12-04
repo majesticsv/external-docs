@@ -21,7 +21,7 @@ antes de abrir o PR.
 
 - `docs/` — as páginas, em Markdown. A barra lateral é gerada a partir das pastas; a ordem e o nome
   de cada categoria ficam no `_category_.json` dela.
-- `docusaurus.config.ts` — navbar, rodapé e metadados.
+- `docusaurus.config.ts` — navbar, rodapé, redirecionamentos (das URLs antigas em `/docs/...`) e metadados.
 - `src/css/custom.css` — cores e fontes da marca.
 - `static/` — arquivos servidos como estão (logo, favicon, fontes, `CNAME`).
 
