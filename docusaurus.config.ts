@@ -104,6 +104,11 @@ const config: Config = {
       },
       items: [
         {
+          to: "/cli",
+          label: "CLI",
+          position: "left",
+        },
+        {
           to: "/tutoriais",
           label: "Tutoriais",
           position: "left",
@@ -131,10 +136,8 @@ const config: Config = {
         {
           title: "Documentação",
           items: [
-            {
-              label: "Tutoriais",
-              to: "/tutoriais",
-            },
+            { label: "CLI", to: "/cli" },
+            { label: "Tutoriais", to: "/tutoriais" },
           ],
         },
         {
