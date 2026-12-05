@@ -30,6 +30,9 @@ Cada projeto pode ter só um pedido de contratação em aberto por vez. Se já e
 Digite o código em **Tem um cupom?**, no **Resumo do Pedido**, antes de finalizar a compra. Depois que o
 pedido é criado, o cupom fica fixo nele (**Cupom aplicado**) e não dá mais para trocar.
 
+Alguns cupons também descontam as renovações do serviço. Nesse caso, você aplica o código de novo em cada fatura
+de renovação: veja [Cupom na renovação](./renovacao-e-atraso.md#cupom-na-renovação).
+
 ## Formas de pagamento
 
 Na tela do pedido, escolha o **Tipo de Pagamento**:

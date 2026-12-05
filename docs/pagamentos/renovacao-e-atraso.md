@@ -24,6 +24,25 @@ Pagou antes do vencimento? O novo mês começa no dia do vencimento, sem perder 
 O valor da renovação é o preço vigente do plano. Reajustes são avisados com pelo menos 30 dias de antecedência e
 só valem a partir do ciclo seguinte ao aviso.
 
+### Cupom na renovação
+
+A fatura de renovação chega sempre com o preço cheio: nenhum desconto entra sozinho. Se você tem um cupom que vale
+na renovação, aplique o código na própria fatura, antes de pagar. Pode ser o cupom com que você contratou o
+serviço, enquanto ainda houver meses de desconto, ou um cupom de renovação divulgado pela Majestic.
+
+1. Em **Faturas**, abra a fatura de renovação e clique em **Pagar**.
+2. Clique em **Tem um cupom de desconto?**, digite o código e clique em **Aplicar**.
+
+O total é recalculado na hora. Repita a cada mês: o desconto vale só para a fatura em que você aplicou o código.
+Para ver qual cupom o serviço tem e por quantas renovações ainda dá para usá-lo, abra o serviço em
+**Configurações** → **Plano e cobrança**.
+
+- Cada fatura aceita um cupom só.
+- Fatura agrupada não aceita cupom: desfaça o agrupamento antes. Veja [Faturas](./faturas.md).
+- Se você já tinha começado a pagar (PIX, boleto ou cartão), esse pagamento é cancelado quando o cupom entra, e
+  o saldo reservado volta para a conta. Pague de novo, com o valor novo.
+- Serviços com valor negociado não aceitam cupom.
+
 ## Se a fatura não for paga
 
 | Quando | O que acontece |
