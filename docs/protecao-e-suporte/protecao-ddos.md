@@ -18,6 +18,9 @@ Servidores de jogos são alvos frequentes porque usam UDP e respondem a qualquer
 como o do TCP. Cada jogo tem o próprio protocolo, então uma proteção genérica deixa passar tráfego que imita o
 jogo ou, no exagero, derruba jogadores de verdade.
 
+Os tipos de ataque mais comuns e os sinais de que o servidor está sendo atacado estão em
+[O que é um ataque DDoS](./o-que-e-ddos.md).
+
 ## Proteção por jogo
 
 A proteção reconhece o tráfego legítimo de cada jogo e descarta o resto. Nas VPS, você escolhe o perfil do jogo
