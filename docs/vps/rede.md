@@ -1,5 +1,5 @@
 ---
-sidebar_position: 4
+sidebar_position: 5
 title: Rede
 description: Rede privada (VPC), IPs públicos, IPv6 e consumo de rede da VPS.
 ---

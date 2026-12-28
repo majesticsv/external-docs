@@ -4,6 +4,6 @@
   "link": {
     "type": "generated-index",
     "slug": "/servidores-de-jogos",
-    "description": "Console, arquivos, mods, agendamentos e configurações do seu servidor de jogo."
+    "description": "Console, arquivos, mods, agendamentos, configurações e banco de dados do seu servidor de jogo."
   }
 }

@@ -38,4 +38,5 @@ firewall, pedidos e tickets pelo terminal, em scripts, no CI ou junto com agente
 - [Discord](https://discord.gg/DTtEnAfBac): comunidade e suporte.
 
 Não achou o que procurava? Abra um ticket pelo painel (ou com
-[`mjsv ticket open`](./cli/comandos/tickets.md)) ou fale com a gente no Discord.
+[`mjsv ticket open`](./cli/comandos/tickets.md)), fale com a gente no Discord ou escreva para
+[contato@mjsv.io](mailto:contato@mjsv.io). Veja [Suporte](./protecao-e-suporte/suporte.md).

@@ -1,5 +1,5 @@
 ---
-sidebar_position: 6
+sidebar_position: 7
 title: Reinstalar o sistema
 description: Como reinstalar o sistema operacional da VPS e definir uma nova senha de root.
 ---

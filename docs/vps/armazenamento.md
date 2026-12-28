@@ -1,5 +1,5 @@
 ---
-sidebar_position: 5
+sidebar_position: 6
 title: Armazenamento
 description: Como comprar, anexar, desanexar e usar volumes adicionais na VPS.
 ---

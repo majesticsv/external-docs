@@ -42,7 +42,7 @@ mjsv product list --filter serviceType=VIRTUALMACHINE
 | `mjsv order pay PEDIDO` | Paga um pedido (veja [Pagamento](#pagamento)). |
 | `mjsv order cancel PEDIDO` | Cancela um pedido. Pede confirmação. |
 | `mjsv order delete PEDIDO` | Apaga um pedido ainda não pago e devolve o saldo reservado. Pede confirmação. |
-| `mjsv order invoice PEDIDO` | Baixa a fatura em PDF (padrão: `fatura-PEDIDO.pdf` na pasta atual; mude com `-o`). |
+| `mjsv order invoice PEDIDO` | Baixa a fatura em PDF (padrão: `fatura-PEDIDO.pdf` na pasta atual; mude com `-o`). A fatura não é a nota fiscal: veja [Nota fiscal](../../pagamentos/faturas.md#nota-fiscal). |
 | `mjsv order coupon CODIGO` | Consulta um cupom. A elegibilidade final aparece no `order quote`. |
 | `mjsv order metadata` | Campos de filtro e ordenação da listagem de pedidos. |
 
@@ -77,6 +77,9 @@ mjsv order create --service s4Lm8 --product Vb6nQ --option Cp1aB=Op9xY --option 
 | `mjsv order pay PEDIDO` | Gera o pagamento e mostra a URL para você abrir no navegador (padrão: `--method MercadoPago`). |
 | `mjsv order pay PEDIDO --method Balance` | Paga tudo com o saldo da carteira, na hora. Pede confirmação. |
 | `mjsv order pay PEDIDO --use-balance` | Usa o saldo da carteira para cobrir parte do valor e paga o resto pelo método escolhido. Pede confirmação. |
+
+Os valores aceitos em `--method` são os que `mjsv payment methods` lista. As formas de pagamento do
+painel estão em [Contratar e pagar](../../pagamentos/contratar.md#formas-de-pagamento).
 
 ## Exemplos
 

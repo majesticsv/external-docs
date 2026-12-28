@@ -41,8 +41,8 @@ output = "table"
 
 ## Organização padrão {#organizacao-padrao}
 
-Quase todo comando age dentro de uma organização. Para ver as organizações da sua conta e escolher
-a padrão:
+Quase todo comando age dentro de uma organização, que é o mesmo que um
+[projeto](../conta/projetos.md) do painel. Para ver as organizações da sua conta e escolher a padrão:
 
 ```bash
 mjsv org list        # a organização corrente aparece marcada com *
@@ -86,6 +86,9 @@ Valem para qualquer comando e podem vir antes ou depois dele (`mjsv --output jso
 | `MJSV_NO_BANNER` | Sem banners e ilustrações. Tabelas, cartões e símbolos continuam. |
 | `MJSV_ASCII` | Força os desenhos em ASCII mesmo num terminal com Unicode. Os acentos continuam. |
 | `TERM=dumb` | Texto simples, sem formatação nenhuma. |
+
+No PowerShell, defina uma variável para a sessão atual com `$env:MJSV_ORG = "ID_DA_ORG"` e apague com
+`Remove-Item Env:MJSV_ORG`. No Linux e no macOS, use `export MJSV_ORG=ID_DA_ORG` e `unset MJSV_ORG`.
 
 O script de instalação também lê `MJSV_INSTALL_DIR` e `MJSV_VERSION` (veja
 [Instalação](./instalacao.md#opcoes-do-script)).

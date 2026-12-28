@@ -36,6 +36,8 @@ Se o servidor tem um banco de dados, a aba **Database** mostra os dados de conex
 
 Não é possível criar bancos de dados pelo painel. Em caso de dúvida, [abra um ticket](../protecao-e-suporte/suporte.md).
 
+Como usar o banco num plugin, abrir no seu computador e fazer uma cópia está em [Banco de dados](./banco-de-dados.md).
+
 ## Reinstalar o servidor
 
 Na **Zona de perigo**, **Reinstalar servidor** roda de novo a instalação do jogo com as configurações atuais. Use quando arquivos do
@@ -44,6 +46,6 @@ jogo estiverem corrompidos ou quando o suporte pedir.
 :::danger
 
 A reinstalação não pode ser desfeita, e **arquivos no diretório raiz podem ser apagados**. Baixe uma cópia do
-mundo e das configurações antes. Veja [Arquivos e SFTP](./arquivos-e-sftp.md).
+mundo, das configurações e do banco de dados antes. Veja [Cópias de segurança](./arquivos-e-sftp.md#cópias-de-segurança).
 
 :::
