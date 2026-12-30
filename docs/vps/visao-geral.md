@@ -17,6 +17,8 @@ No topo ficam as informações de que você precisa para acessar a máquina:
 - **Senha do sistema**: use **Revelar** para ver e **Copiar** para copiar.
 - **IP público**: o endereço para acessar a VPS de fora.
 
+Com esses dados, você [entra por SSH](./acesso.md) e [transfere arquivos](./transferir-arquivos.md) para a VPS.
+
 Os botões **Ligar**, **Desligar** e **Reiniciar** controlam a energia da VPS. Para usá-los, você precisa da
 permissão **Controlar energia das VPS**.
 

@@ -29,7 +29,7 @@ leva de alguns segundos a alguns minutos, dependendo do jogo.
 | **Mods** ou **Plugins** | Instalador de mods, modpacks e plugins. Só no Minecraft e no Project Zomboid. Veja [Mods e plugins](./mods-e-plugins.md). |
 | **SFTP** | Dados para acessar os arquivos por um programa de SFTP. Veja [Arquivos e SFTP](./arquivos-e-sftp.md#sftp). |
 | **Agendamentos** | Tarefas automáticas, como reiniciar todo dia. Veja [Agendamentos](./agendamentos.md). |
-| **Database** | Dados de conexão do banco de dados, quando o servidor tem um. Veja [Configurações](./configuracoes.md#banco-de-dados). |
+| **Database** | Dados de conexão do banco de dados, quando o servidor tem um. Veja [Banco de dados](./banco-de-dados.md). |
 | **Configurações** | Variáveis de inicialização, reinstalação, plano e cobrança. Veja [Configurações](./configuracoes.md). |
 
 As abas que cada pessoa vê dependem das [permissões](../conta/equipe-e-permissoes.md#permissões) dela no

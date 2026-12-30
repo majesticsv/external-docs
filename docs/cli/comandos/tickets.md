@@ -21,6 +21,9 @@ vê no painel.
 | `mjsv ticket close TICKET` | Fecha um ticket. Pede confirmação. |
 | `mjsv ticket reopen TICKET` | Reabre um ticket fechado. |
 
+Para inserir imagens (prints) num ticket, use o painel. Veja
+[Abrir um ticket](../../protecao-e-suporte/suporte.md#abrir-um-ticket).
+
 O `ticket list` também aceita paginação e busca (`--page`, `--count`, `--search`; veja
 [Listagens](./conta-e-organizacoes.md#listagens-paginacao-e-filtros)).
 

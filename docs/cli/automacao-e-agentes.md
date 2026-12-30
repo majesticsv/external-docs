@@ -53,6 +53,19 @@ for svc in $(mjsv vm list --output json | jq -r '.data[].serviceId'); do
 done
 ```
 
+No PowerShell, o `ConvertFrom-Json` faz o papel do `jq`:
+
+```powershell
+# ids de serviço de todas as VPS da organização
+(mjsv vm list --output json | ConvertFrom-Json).data.serviceId
+
+# estado de energia de cada uma
+foreach ($svc in (mjsv vm list --output json | ConvertFrom-Json).data.serviceId) {
+  "== $svc"
+  mjsv vm power $svc --output json
+}
+```
+
 Os campos do JSON são os da API e podem mudar entre versões. Em pipelines, fixe a versão do `mjsv`
 na instalação (`--version vX.Y.Z`) e trate campos ausentes.
 
@@ -127,7 +140,35 @@ jobs:
 ```
 
 Para comandos que agem na organização (como `vm list`), defina também `MJSV_ORG` com o id da
-organização, ou passe `--org`.
+organização, ou passe `--org`. O id da organização não é segredo: guarde numa variável do repositório
+(`gh variable set MJSV_ORG`) e leia com `${{ vars.MJSV_ORG }}`.
+
+Para rodar um job em horário fixo, sem depender de deploy, use `on: schedule`. O horário do cron do
+GitHub Actions é em UTC:
+
+```yaml
+on:
+  schedule:
+    - cron: "0 8 * * *"   # todo dia às 8h UTC (5h em Brasília)
+  workflow_dispatch:       # permite rodar na mão pela aba Actions
+
+jobs:
+  energia:
+    runs-on: ubuntu-latest
+    env:
+      MJSV_TOKEN: ${{ secrets.MJSV_TOKEN }}
+      MJSV_ORG: ${{ vars.MJSV_ORG }}
+    steps:
+      # instale o mjsv como no exemplo acima
+      - run: |
+          for svc in $(mjsv vm list --output json | jq -r '.data[].serviceId'); do
+            mjsv vm power "$svc" --output json
+          done
+```
+
+Para tarefas dentro de um servidor de jogo, como reiniciar todo dia, prefira os
+[agendamentos](../servidores-de-jogos/agendamentos.md) do próprio servidor: eles não precisam de CI
+nem de chave de API.
 
 ## Agentes de IA
 

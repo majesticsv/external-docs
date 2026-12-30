@@ -10,6 +10,9 @@ Um **projeto** agrupa serviços, faturas, tickets e as pessoas que têm acesso a
 para separar, por exemplo, a sua comunidade de jogo da infraestrutura da sua empresa: cada um tem a própria
 equipe, as próprias permissões e as próprias faturas.
 
+No [CLI](../cli/comandos/conta-e-organizacoes.md), o projeto aparece como **organização**, o nome que usamos
+internamente. É a mesma coisa.
+
 ## Criar um projeto
 
 - No painel, clique em **Criar Projeto**. Se você ainda não tem nenhum, a tela inicial mostra **Criar seu

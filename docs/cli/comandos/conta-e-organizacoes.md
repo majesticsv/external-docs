@@ -9,6 +9,12 @@ description: Comandos do mjsv para login, perfil, organizações, membros, cargo
 Comandos da sua conta e das organizações de que você participa. Os comandos de organização agem na
 [organização corrente](../configuracao.md#organizacao-padrao) (ou na que você passar em `--org`).
 
+:::info Organização é o mesmo que projeto
+No CLI, o [projeto](../../conta/projetos.md) do painel se chama **organização**, o nome que usamos
+internamente. É a mesma coisa: os comandos `mjsv org`, a opção `--org` e a variável `MJSV_ORG`
+agem sobre os seus projetos.
+:::
+
 ## Conta
 
 | Comando | O que faz |

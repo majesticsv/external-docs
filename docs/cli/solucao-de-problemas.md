@@ -121,3 +121,4 @@ mjsv vm show s4Lm8 -vv
 - **Problema com um serviço contratado**: abra um ticket pelo painel ou com
   [`mjsv ticket open`](./comandos/tickets.md).
 - **Comunidade**: fale com a gente no [Discord](https://discord.gg/DTtEnAfBac).
+- **E-mail**: [contato@mjsv.io](mailto:contato@mjsv.io). Veja [Suporte](../protecao-e-suporte/suporte.md).
